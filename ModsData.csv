@@ -71,7 +71,7 @@ InfoLoom,,,,,,,,91433
 Europhalia,,,,,,,,91596
 Candy Commercial LUT,,,,,,,,91836
 Whiteness Toggle,,,,,,,,80826
-Time & Weather Anarchy,,,,,,,,88893
+Time & Weather Anarchy,,,TRUE,,,,,88893
 Region Flag Icons,,,,,,,,95437
 Improved Building Level Info View,,,,,,,,95499
 星霖市路网城建版【60万人海岛存档】,,,,,,,,95806
@@ -455,7 +455,7 @@ Articulated Buses,,,,,,,,148570
 Árvore Absorption System,,,,,,,,150254
 TINB Assets WE-Module,,,,,,,,143761
 Custom Land Parcel,,,,,,,,150138
-Town Road Lane — Road Markings,,,,,BROKEN,,,150863
+Town Road Lane — Road Markings,,,,,,,,150863
 Flex It,,,,,,,,151744
 Vehicle Quantity & Transit Adjuster / 车辆数量与公共交通调节器,,,,,,,,146322
 Plop Shuffle,,,,,,,,152275
@@ -539,3 +539,7 @@ Taskly,,,,,,,,140676
 District Groups,,,,,,,,154658
 Better Education Infoview,,,,,,,,149918
 [Beta] Better Building Menu,,,,,BETA,,,158589
+Automatic Bulldoze and Repair,,,,,,,,142766
+Move The Taxi,,,,,,,,170283
+Unlimited Power Lines,,,,,,,,170389
+Copaste,,,,,,,,154371
