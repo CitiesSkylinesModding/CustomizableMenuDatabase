@@ -239,7 +239,7 @@ Performance Monitor,,,,,,,,84661
 CustomAssetPack,,,,,BETA;BROKEN,,,84778
 MultiTest,,,,,BETA,,,84887
 Columbia Valley,,,,,BROKEN,,,84888
-Silence XP,,,,,BROKEN,,,84953
+Silence XP,,,,,,,,84953
 Traffic Mod,,,,,BETA;BROKEN,,,85078
 StraightRoadsDefaultMode,,,,,,,,85081
 City Stats,,,,,,,,85284
@@ -551,3 +551,7 @@ Area Bulldozer,,,,,,,,153684
 City Monitor,,,,,,,,158167
 Enhanced Graphics and Textures,,,,,,,,161533
 Sign Builder: Saudi Edition,,,,,,,,166808
+Company Tycoon,,,,,,,,170393
+WaterDrain,,,,,,,,170395
+CityStocks,,,,,,,,170396
+ForceIn — fill high-density housing,,,,,,,,170439
